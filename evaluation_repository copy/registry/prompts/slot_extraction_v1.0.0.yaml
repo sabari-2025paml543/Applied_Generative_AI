@@ -1,0 +1,4 @@
+version: "1.0.0"
+system_instruction: "Extract patient name, doctor name, and date from appointment request text."
+user_template: 'Text: "{user_input}"
+Respond ONLY with JSON matching the expected schema.'

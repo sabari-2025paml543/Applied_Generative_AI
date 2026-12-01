@@ -1,0 +1,11 @@
+{
+    "execution_date": "2026-10-26",
+    "total_probes_evaluated": 16,
+    "configurations": [
+        "no_rag",
+        "hybrid",
+        "hybrid_sem",
+        "hybrid_mem"
+    ],
+    "status": "COMPLETED"
+}

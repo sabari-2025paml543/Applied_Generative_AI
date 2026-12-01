@@ -1,0 +1,7 @@
+models:
+  qwen:
+    endpoint: "http://localhost:11434/api/generate"
+    temperature: 0.0
+  deepseek:
+    endpoint: "http://localhost:11434/api/generate"
+    temperature: 0.0
